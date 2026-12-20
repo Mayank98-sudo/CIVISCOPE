@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-19T22:33:18.846742+00:00",
+  "collected_at": "2026-12-20T01:27:11.509984+00:00",
   "locations": [
     {
       "id": 2860223,
@@ -147,8 +147,8 @@
       "station": "Santushti Apartments, Vasant Kunj",
       "pollutant": "PM2.5",
       "unit": "ug/m3",
-      "value": 219.8,
-      "observation_time": "2026-12-19T22:00:00+00:00"
+      "value": 231.2,
+      "observation_time": "2026-12-20T01:00:00+00:00"
     },
     {
       "location_id": 4712609,
@@ -156,8 +156,8 @@
       "station": "Air Check",
       "pollutant": "PM2.5",
       "unit": "ug/m3",
-      "value": 235.8,
-      "observation_time": "2026-12-19T22:00:00+00:00"
+      "value": 266.5,
+      "observation_time": "2026-12-20T01:00:00+00:00"
     },
     {
       "location_id": 6145551,
@@ -165,35 +165,11 @@
       "station": "Anand Lok",
       "pollutant": "PM2.5",
       "unit": "ug/m3",
-      "value": 347.2,
-      "observation_time": "2026-12-19T22:00:00+00:00"
+      "value": 334.0,
+      "observation_time": "2026-12-20T01:00:00+00:00"
     }
   ],
   "history": [
-    {
-      "location_id": 2860223,
-      "sensor_id": 9320367,
-      "station": "GK1 (Oberoi Terrace)",
-      "pollutant": "PM2.5",
-      "unit": "ug/m3",
-      "value": 266.0,
-      "interval_start": "2026-12-17T22:30:00+00:00",
-      "observation_time": "2026-12-17T23:30:00+00:00",
-      "flagged": false,
-      "percent_complete": 100.0
-    },
-    {
-      "location_id": 2860223,
-      "sensor_id": 9320367,
-      "station": "GK1 (Oberoi Terrace)",
-      "pollutant": "PM2.5",
-      "unit": "ug/m3",
-      "value": 287.0,
-      "interval_start": "2026-12-17T23:30:00+00:00",
-      "observation_time": "2026-12-18T00:30:00+00:00",
-      "flagged": false,
-      "percent_complete": 100.0
-    },
     {
       "location_id": 2860223,
       "sensor_id": 9320367,
@@ -587,30 +563,6 @@
       "value": 98.3,
       "interval_start": "2026-12-19T08:30:00+00:00",
       "observation_time": "2026-12-19T09:30:00+00:00",
-      "flagged": false,
-      "percent_complete": 100.0
-    },
-    {
-      "location_id": 4663956,
-      "sensor_id": 13273790,
-      "station": "Santushti Apartments, Vasant Kunj",
-      "pollutant": "PM2.5",
-      "unit": "ug/m3",
-      "value": 178.0,
-      "interval_start": "2026-12-17T22:30:00+00:00",
-      "observation_time": "2026-12-17T23:30:00+00:00",
-      "flagged": false,
-      "percent_complete": 100.0
-    },
-    {
-      "location_id": 4663956,
-      "sensor_id": 13273790,
-      "station": "Santushti Apartments, Vasant Kunj",
-      "pollutant": "PM2.5",
-      "unit": "ug/m3",
-      "value": 173.0,
-      "interval_start": "2026-12-17T23:30:00+00:00",
-      "observation_time": "2026-12-18T00:30:00+00:00",
       "flagged": false,
       "percent_complete": 100.0
     },
@@ -1088,30 +1040,6 @@
       "station": "Air Check",
       "pollutant": "PM2.5",
       "unit": "ug/m3",
-      "value": 138.0,
-      "interval_start": "2026-12-17T22:30:00+00:00",
-      "observation_time": "2026-12-17T23:30:00+00:00",
-      "flagged": false,
-      "percent_complete": 100.0
-    },
-    {
-      "location_id": 4712609,
-      "sensor_id": 15289075,
-      "station": "Air Check",
-      "pollutant": "PM2.5",
-      "unit": "ug/m3",
-      "value": 140.0,
-      "interval_start": "2026-12-17T23:30:00+00:00",
-      "observation_time": "2026-12-18T00:30:00+00:00",
-      "flagged": false,
-      "percent_complete": 100.0
-    },
-    {
-      "location_id": 4712609,
-      "sensor_id": 15289075,
-      "station": "Air Check",
-      "pollutant": "PM2.5",
-      "unit": "ug/m3",
       "value": 173.0,
       "interval_start": "2026-12-18T00:30:00+00:00",
       "observation_time": "2026-12-18T01:30:00+00:00",
@@ -1571,30 +1499,6 @@
       "value": 202.0,
       "interval_start": "2026-12-19T14:30:00+00:00",
       "observation_time": "2026-12-19T15:30:00+00:00",
-      "flagged": false,
-      "percent_complete": 100.0
-    },
-    {
-      "location_id": 6145551,
-      "sensor_id": 14745878,
-      "station": "Anand Lok",
-      "pollutant": "PM2.5",
-      "unit": "ug/m3",
-      "value": 251.0,
-      "interval_start": "2026-12-17T22:30:00+00:00",
-      "observation_time": "2026-12-17T23:30:00+00:00",
-      "flagged": false,
-      "percent_complete": 100.0
-    },
-    {
-      "location_id": 6145551,
-      "sensor_id": 14745878,
-      "station": "Anand Lok",
-      "pollutant": "PM2.5",
-      "unit": "ug/m3",
-      "value": 267.0,
-      "interval_start": "2026-12-17T23:30:00+00:00",
-      "observation_time": "2026-12-18T00:30:00+00:00",
       "flagged": false,
       "percent_complete": 100.0
     },
