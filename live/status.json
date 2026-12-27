@@ -1,6 +1,5 @@
 {
-  "ok": true,
-  "checked_at": "2026-12-27T06:36:51.105196+00:00",
-  "collected_at": "2026-12-27T06:36:49.701567+00:00",
-  "reason": "Complete selected-sensor collection published"
+  "ok": false,
+  "checked_at": "2026-12-27T14:00:02.137652+00:00",
+  "reason": "Collection failed (RuntimeError); previous measurements retained"
 }
